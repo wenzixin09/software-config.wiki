@@ -8,8 +8,7 @@ wget http://nginx.org/download/nginx-1.15.9.tar.gz
     wget http://luajit.org/download/LuaJIT-2.0.2.tar.gz
     make install PREFIX=/usr/local/LuaJIT
     export LUAJIT_LIB=/usr/local/LuaJIT/lib
-
-export LUAJIT_INC=/usr/local/LuaJIT/include/luajit-2.0
+    export LUAJIT_INC=/usr/local/LuaJIT/include/luajit-2.0
 
 
 auto/configure --with-cc=cl --builddir=objs --prefix= 
