@@ -3,11 +3,14 @@ https和nginx
 https://www.infinisign.com/faq/incomplete-ssl-certificate-chain-causes-browser-untrustworthy
 
  1. 下载 nginx 
-wget http://nginx.org/download/nginx-1.15.9.tar.gz
+    wget http://nginx.org/download/nginx-1.15.9.tar.gz
  2. 下载 lua
     wget http://luajit.org/download/LuaJIT-2.0.2.tar.gz
+
     make install PREFIX=/usr/local/LuaJIT
+
     export LUAJIT_LIB=/usr/local/LuaJIT/lib
+
     export LUAJIT_INC=/usr/local/LuaJIT/include/luajit-2.0
 
 
