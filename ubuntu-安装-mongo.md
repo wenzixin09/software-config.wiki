@@ -17,5 +17,6 @@ numactl --interleave=all mongod  -f /etc/mongod.conf
 
 // 添加
 sudo adduser 
-  // 配置ubuntu mongo服务
+
+// 配置ubuntu mongo服务
 https://blog.csdn.net/moqsien/article/details/79818813
